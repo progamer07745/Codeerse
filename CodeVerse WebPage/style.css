@@ -1,0 +1,139 @@
+body{
+    margin: 0px;
+    background-color: white;
+    font-family: "Montserrat", sans-serif;
+
+}
+.header{
+    /* position: relative;
+    bottom: 50px; */
+    display: flex;
+    justify-content: space-between; 
+    background-color: black;
+    color: white;
+    margin: 0px;
+    align-items: center;
+    padding: 10px;
+    margin: 0px;
+    font-weight: 900;
+}
+
+.header img{
+    position: relative;
+    width: auto;
+    height: 90px;
+}
+.Links a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    padding: 10px;
+}
+
+.box{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    margin-top : 150px;
+    border-radius: 50px;
+    height: 500px; 
+    text-align: center;
+    left: 700px;
+}
+
+.login-box h1{
+    color: white;
+    text-align: center;
+    font-size: 70px;
+}
+
+
+
+.input-box {
+    margin: 40px;
+}
+
+.input-box input{
+    position: relative;
+    border: 2px solid white;
+    outline: none;
+    border-radius: 200px;
+    padding-left: 30px;
+    font-size: 18px;
+    color: white;
+    width: 430px;
+    height: 48px;
+    background: transparent;
+}
+
+.input-box input::placeholder{
+    color: white;
+    font-size: 18px;
+    padding-left: 20px;
+}
+
+
+.remember-forget {
+    position: relative;
+    color: white;
+    bottom: 20px;
+}
+
+.input-box i {
+    position: relative;
+    color: white;
+    font-size: 26px;
+    top: 8px;
+    font-weight: 600;
+}
+
+.remember-forget label{
+    position: relative;
+    right: 83px;
+}
+
+
+.remember-forget a{
+    position: relative;
+    left: 80px;
+    text-decoration: none;
+    font-size: 17px;
+    color: white;
+}
+
+.remember-forget a:hover{
+    text-decoration: underline;
+}
+
+
+.register-link {
+    color: white;
+}
+
+.register-link a{
+    position: relative;
+    text-decoration: none;
+    padding: 5px 10px;
+    left: 20px;
+    font-size: 18px;
+    color: white;
+}
+
+.register-link a:hover{
+    text-decoration: underline;
+}
+
+
+.btn{
+    border-radius: 40px;
+    font-size: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: white;
+}
+
+.btn:hover{
+    background-color: rgb(184, 184, 184);
+}
